@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 .DS_Store
 .streamlit/secrets.toml
+v2_data/
+models/word_*
+*.mp4
+*.npy
