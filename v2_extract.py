@@ -10,7 +10,7 @@ import mediapipe as mp
 
 BASE = os.path.expanduser("~/Downloads/ASL_Citizen")
 OUT = "v2_data"
-WORDS = ["SORRY", "WHO", "TALK2", "ONEMORE1", "HELLO"]
+WORDS = ["SORRY", "WHO", "TALK1", "ONEMORE1", "HELLO"]
 T = 32            # frames kept per clip
 STRIDE = 2        # run hand detection on every 2nd frame
 MAXW = 640        # shrink frames to this width
