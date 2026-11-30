@@ -6,6 +6,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
 from sklearn.svm import SVC
+from sklearn.neural_network import MLPClassifier
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import GroupKFold, cross_val_score
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
@@ -43,6 +44,8 @@ models = {
     "LogReg": make_pipeline(StandardScaler(), LogisticRegression(C=0.1, max_iter=3000)),
     "LinearSVM": make_pipeline(StandardScaler(), SVC(kernel="linear", C=0.1, probability=True)),
     "RandomForest": RandomForestClassifier(n_estimators=300, random_state=42, n_jobs=2),
+    "MLP": make_pipeline(StandardScaler(), MLPClassifier(hidden_layer_sizes=(64,), alpha=0.01,
+                                                       max_iter=1000, random_state=42)),
 }
 
 cv = GroupKFold(n_splits=5)
