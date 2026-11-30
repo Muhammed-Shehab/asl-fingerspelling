@@ -5,7 +5,7 @@ import numpy as np
 import joblib
 import mediapipe as mp
 
-MODEL = "models/word_baseline.joblib"
+MODEL = "models/word_mirror.joblib"
 HAND_COMPLEXITY = 1   # set to 0 if the app runs slowly
 POSE_EVERY = 3        # run Pose on every 3rd frame while recording
 T = 32
